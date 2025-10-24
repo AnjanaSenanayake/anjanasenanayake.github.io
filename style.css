@@ -11,7 +11,7 @@ body {
   line-height: 1.6;
   font-weight: 400;
   font-family: "Roboto", "HelveticaNeue", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  color: #FFFFFF;
+  color: #000000;
 }
 
 /**
@@ -20,7 +20,7 @@ body {
 a {
   font-weight: normal;
   text-decoration: none; 
-  color:#EF6D3D;
+  color:#3d58ef;
 }
 a:focus {
   outline: thin dotted;
@@ -93,7 +93,7 @@ blockquote p:last-child {
 /* Full size background image */
 html, #container, .inner { background-color:transparent;}
 html {
-  background:url(background.jpg) center center no-repeat fixed;
+  background:url(background) center center no-repeat fixed;
   background-size:cover;
 }
 body {
@@ -101,9 +101,9 @@ body {
   margin:25px auto;
 }
 header, #content, footer { 
-  background: rgba(0,0,0,.8); 
+  background: rgba(255, 255, 255, 0.8); 
   padding:25px;
-  color:#FFFFFF; 
+  color:#000000; 
 }
 iframe {
   max-width:100%;
@@ -122,13 +122,13 @@ ul.main-menu li a {
   margin-right:20px;
   font-size:2.0rem;
   border-bottom: solid transparent 3px;
-  color:#cfd2da;
+  color:#797b7e;
 }
 ul.main-menu li a:hover {
-  color:#FFFFFF;
+  color:#030303;
 }
 ul.main-menu li a.active {
-  color:#FFFFFF;
+  color:#000000;
   border-bottom-color:#EF6D3D;
 }
 
@@ -140,4 +140,43 @@ ul.main-menu li a.active {
   display:block;
 }
 
+.myitem {
+    display: flex;
+    margin-bottom: 5px;
+    padding-bottom: 1px;
+}
 
+.myitem-sub {
+    margin-bottom: 5px;
+}
+
+.myitem-sub-sub {
+  /* font-size: 1.1rem; */
+  color: #3498db;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.myitem-year {
+    flex: 1;
+    text-align: right;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.location {
+    font-style: italic;
+    color: #7f8c8d;
+    margin-bottom: 8px;
+}
+
+.honors {
+    color: #27ae60;
+    font-weight: 500;
+}
+
+.divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, #3498db, transparent);
+    margin: 20px 0;
+}
